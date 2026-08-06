@@ -17,7 +17,6 @@ ones I learn the most from.
 ## Projects
 
 **[TradeWise](https://github.com/TanmeetSaini/TradeWise)** - [Live Demo](https://tradewise-app.vercel.app)  
-*C++, FastAPI, Next.js, TypeScript, Supabase*
 
 A crypto strategy backtester and paper trading application. Strategies are represented
 as trees of indicator rules and evaluated over historical price data by a C++
@@ -25,7 +24,6 @@ backtesting engine. The application models trading fees and slippage, compares e
 strategy against buy-and-hold, and includes paper trading with live market data.
 
 **[Counter-Speech Generation](https://github.com/TanmeetSaini/Counter-Speech-Generation)**  
-*Python, Ollama, Hugging Face, LoRA*
 
 Research project from my NLP internship exploring counter-speech generation with
 locally hosted language models. The project compares prompting techniques, evaluates
