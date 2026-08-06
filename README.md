@@ -16,7 +16,7 @@ ones I learn the most from.
 
 ## Projects
 
-**[TradeWise](https://github.com/TanmeetSaini/TradeWise)** · [Live Demo](https://tradewise-app.vercel.app)  
+**[TradeWise](https://github.com/TanmeetSaini/TradeWise)** - [Live Demo](https://tradewise-app.vercel.app)  
 *C++, FastAPI, Next.js, TypeScript, Supabase*
 
 A crypto strategy backtester and paper trading application. Strategies are represented
