@@ -3,11 +3,14 @@
 I'm a Computer Science student at the University of Illinois Chicago concentrating in
 Software Engineering, graduating in May 2028.
 
-Last year I worked as an NLP Research Intern at UIC, where I was part of a small
-research team building a pipeline to generate counter-speech responses using large
-language models. From preparing the data and generating the responses to evaluating 
-how good they actually were. It was my first real taste of applied AI and it got me 
-even more interested in how software can be used to tackle real-world problems.
+Last year I worked as an NLP Research Intern at UIC on a small research team, building
+a pipeline to generate counter-speech responses using large language models. We explored
+a series of open-weight models, including some smaller ones (such as GPT-2) that produced a lot of
+hallucinations and poor response quality. We tested different generation settings and
+prompting techniques like few-shot prompting, evaluated the responses on a series of
+metrics, and analyzed the results to find trends in AI-generated language. It was my 
+first real taste of applied AI and it got me even more interested in how software can 
+be used to tackle real-world problems.
 
 Outside of class I spend most of my time working on projects and learning new
 technologies. Lately that has been full-stack web development, and the projects I
@@ -25,7 +28,7 @@ strategy against buy-and-hold, and includes paper trading with live market data.
 
 **[Counter-Speech Generation](https://github.com/TanmeetSaini/Counter-Speech-Generation)**  
 
-Research project from my NLP internship exploring counter-speech generation with
-locally hosted language models. The project compares prompting techniques, evaluates
-outputs using multiple metrics, and fine-tunes models with LoRA to reduce refusals and
-improve response quality.
+Research project exploring counter-speech generation with locally hosted language models.
+This repo holds my main contribution, the pipeline that compares prompting techniques, 
+evaluates outputs using multiple metrics, and fine-tunes models with LoRA to reduce refusals
+and improve response quality.
