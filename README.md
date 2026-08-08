@@ -19,7 +19,7 @@ ones I learn the most from.
 
 ## Projects
 
-**[TradeWise](https://github.com/TanmeetSaini/TradeWise)** - [Live Demo](https://tradewise-app.vercel.app)  
+**[TradeWise](https://github.com/TanmeetSaini/TradeWise)** 
 
 A crypto strategy backtester and paper trading application. Strategies are represented
 as trees of indicator rules and evaluated over historical price data by a C++
